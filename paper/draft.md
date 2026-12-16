@@ -8,7 +8,7 @@
 
 **Results.** We build boundary tasks from 1,455 RefSeq plasmids — transposase/integrase boundaries (T1), antimicrobial-resistance (ARG) coding regions (T2) and ARG boundaries (T3) — and evaluate leave-one-host-genus-out. Frozen Genos-m (4.7B paper-reported, ~0.33B active) reaches 0.875/0.845/0.775 mean and 0.736/0.771/0.678 worst-genus AUROC at 2 kb on a fixed 27/7 split; host genus is linearly decodable from one 500-bp window (0.809 balanced accuracy; GC 0.373). A LoRA CPT adapter raises keyword-label T2/T3 to 0.945/0.897 and 0.835/0.700, but the gain is lineage-local and partly a label artifact: on independent CARD labels it is +0.044/−0.001, with a genus-filtered adaptation corpus +0.009/+0.022, and adaptation is also non-positive on an independent mobileOG-db T1 label set. On post-cutoff plasmids (77/62/73 eligible genera), the filtered adapter stays within 0.015 mean of frozen. A pretraining-overlap audit finds 77/1,500 (5.1%) plasmids matching GTDB R220 species representatives and 534/1,500 (35.6%) matching any GTDB R220 genome row; held-out genera are therefore adapter-level, not backbone-level, zero-shot.
 
-**Availability and Implementation.** Code, task files, per-genus results, logs and the number-provenance table are available at [AUTHOR-INFO: GitHub URL] and archived at Zenodo [AUTHOR-INFO: DOI].
+**Availability and Implementation.** Code, task files, per-genus results, logs and the number-provenance table are available at https://github.com/shawncsx/plasmid-gfm and archived at Zenodo [AUTHOR-INFO: DOI].
 
 **Contact.** [AUTHOR-INFO]
 
@@ -147,7 +147,7 @@ TABLECAP::Table 5. Temporal holdout: RefSeq complete plasmids deposited after th
 
 ## 8. Reproducibility, availability and AI disclosure
 
-All code, task files, per-genus results, logs and the number-provenance table are in the project repository ([AUTHOR-INFO: GitHub URL]) and archived at Zenodo ([AUTHOR-INFO: DOI]); core scripts include `build_tasks.py`, `build_win2k.py`, `embed_tasks2.py`, `embed_tasks_lora.py`, `train_lora_v3.py`, `eval_lgout_w.py`, `eval_win.py`, `p0_2_eval_temporal_torch.py` and `stats_ci.py`, plus analysis/plotting scripts; `NUMBER_PROVENANCE.md` maps every headline number to its source JSON/key. Data are public RefSeq/GTDB/CARD/mobileOG-db downloads; `[AUTHOR-INFO: license]`.
+All code, task files, per-genus results, logs and the number-provenance table are in the project repository (https://github.com/shawncsx/plasmid-gfm) and archived at Zenodo ([AUTHOR-INFO: DOI]); core scripts include `build_tasks.py`, `build_win2k.py`, `embed_tasks2.py`, `embed_tasks_lora.py`, `train_lora_v3.py`, `eval_lgout_w.py`, `eval_win.py`, `p0_2_eval_temporal_torch.py` and `stats_ci.py`, plus analysis/plotting scripts; `NUMBER_PROVENANCE.md` maps every headline number to its source JSON/key. Data are public RefSeq/GTDB/CARD/mobileOG-db downloads; code is released under MIT and text/figures under CC-BY-4.0 (see `LICENSE` files).
 
 **AI use disclosure.** In accordance with the ISCB LLM policy and ICMJE/COPE guidance, AI systems are not authors and take no responsibility for the work. AI tools assisted with code drafting, analysis scripting, figure generation and language editing; all experimental runs were executed by the authors' scripts on the authors' compute, all numbers were traced to result files in `NUMBER_PROVENANCE.md`, and the human authors verified, interpreted and take full responsibility for the entire content. [AUTHOR-INFO: exact tool names/versions and dates].
 
