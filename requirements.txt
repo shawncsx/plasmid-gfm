@@ -1,0 +1,15 @@
+# Tested environment: Linux, Python 3.12.15, CUDA 12.8 (2 x NVIDIA RTX PRO 5000 72GB)
+# Main environment used for embeddings, LoRA/CPT, SFT, probing and plotting.
+numpy==2.3.5
+scipy==1.17.0
+pandas==3.0.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+torch==2.10.0
+transformers==5.24.1
+peft==0.22.0
+safetensors>=0.4
+huggingface_hub>=0.30
+
+# Note: GENERanno and DNABERT-2 embedding used a separate transformers 4.46
+# environment (see scripts/mk_tf4_env.sh and scripts/embed_generanno.py).

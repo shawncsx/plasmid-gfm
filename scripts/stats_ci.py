@@ -6,11 +6,13 @@ Reads local results/*.json (copied from server) and writes paper/stats_ci.md.
 import json
 import os
 import random
+from pathlib import Path
 
 import numpy as np
 
-RES = r"D:\shawn\git\GFM-map\plasmid-gfm\results"
-OUT = r"D:\shawn\git\GFM-map\plasmid-gfm\paper\stats_ci.md"
+ROOT = Path(os.environ.get("PLASMID_GFM_ROOT", Path(__file__).resolve().parents[1]))
+RES = str(ROOT / "results")
+OUT = str(ROOT / "paper" / "stats_ci.md")
 HOLD = ["Klebsiella", "Staphylococcus", "Enterococcus", "Levilactobacillus",
         "Acinetobacter", "Escherichia", "Borreliella"]
 RNG = np.random.default_rng(20261216)

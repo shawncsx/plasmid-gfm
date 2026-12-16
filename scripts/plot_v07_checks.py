@@ -7,8 +7,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-R = r"D:\shawn\git\GFM-map\plasmid-gfm\results"
-OUT = r"D:\shawn\git\GFM-map\plasmid-gfm\figures\v07_new_checks.png"
+ROOT = os.environ.get("PLASMID_GFM_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+R = os.path.join(ROOT, "results")
+OUT = os.path.join(ROOT, "figures", "v07_new_checks.png")
 
 
 def J(fn):

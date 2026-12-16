@@ -1,5 +1,5 @@
 """图：属过滤（严格零样本）v4 vs 未过滤 v4 vs 冻结（27/7 均值+最差属；宽口径按零样本/语料内拆分）。"""
-import json, numpy as np
+import json, os, numpy as np
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 import matplotlib
@@ -9,8 +9,9 @@ import matplotlib.pyplot as plt
 def fmt3(v):
     return str(Decimal(str(round(float(v), 10))).quantize(Decimal("0.001"), rounding=ROUND_HALF_UP))
 
-R = Path(r"D:\shawn\git\GFM-map\plasmid-gfm\results")
-OUT = Path(r"D:\shawn\git\GFM-map\plasmid-gfm\figures\filtered_zero_shot.png")
+ROOT = Path(os.environ.get("PLASMID_GFM_ROOT", Path(__file__).resolve().parents[1]))
+R = ROOT / "results"
+OUT = ROOT / "figures" / "filtered_zero_shot.png"
 
 def J(n):
     return json.load(open(R / n))

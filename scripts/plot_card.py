@@ -1,5 +1,6 @@
 """第二标注源（CARD）图：A 关键词命中 CARD 确认率；B CARD 定义任务上的三种模型。"""
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -7,8 +8,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-R = Path(r"D:\shawn\git\GFM-map\plasmid-gfm\results")
-OUT = Path(r"D:\shawn\git\GFM-map\plasmid-gfm\figures\card_second_source.png")
+ROOT = Path(os.environ.get("PLASMID_GFM_ROOT", Path(__file__).resolve().parents[1]))
+R = ROOT / "results"
+OUT = ROOT / "figures" / "card_second_source.png"
 
 
 def J(n):

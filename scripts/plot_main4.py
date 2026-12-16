@@ -1,6 +1,7 @@
 """论文主图 v4：A 面板 2kb 27/7 四柱（冻结 / v4 未过滤 / v4 随机701 / v4 属过滤，均值+最差属）；
 B 面板 500bp 基线阶梯（含 NT-v2 500M 最优层）。"""
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -8,8 +9,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-R = Path(r"D:\shawn\git\GFM-map\plasmid-gfm\results")
-OUT = Path(r"D:\shawn\git\GFM-map\plasmid-gfm\figures\main_figure4.png")
+ROOT = Path(os.environ.get("PLASMID_GFM_ROOT", Path(__file__).resolve().parents[1]))
+R = ROOT / "results"
+OUT = ROOT / "figures" / "main_figure4.png"
 
 
 def J(n):
