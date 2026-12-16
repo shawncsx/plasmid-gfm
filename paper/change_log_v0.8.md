@@ -26,7 +26,7 @@ Date: 2026-12-16. Scope: formatting, metadata, citation verification and consist
 - Numbered citations `[1]`–`[23]` were converted to **author–year** in text and to an alphabetically ordered reference list (Oxford SCIMED style). `paper/references.bib` was rewritten with 23 matching entries (author–year-ready, DOIs/arXiv IDs, article numbers, dataset URL). All 23 entries are cited in text; no numeric citation brackets remain.
 
 ### A4. Public reproducibility repository
-- `https://github.com/shawncsx/plasmid-gfm` is public; v0.8 release commit `ed33e18` was pushed to `main`.
+- `https://github.com/shawncsx/plasmid-gfm` is public; v0.8 release commits `ed33e18` / `42eaebb` were pushed to `main`.
 - `README.md` now gives the complete commands for every table and figure (`plot_main4.py`, `plot_filtered.py`, `plot_card.py`, `plot_v07_checks.py`, `stats_ci.py`), data sources, rebuild commands, seeds, environment, and provenance wording rules.
 - Added `requirements.txt` with the tested environment (Python 3.12.15, CUDA 12.8; torch 2.10.0, transformers 5.24.1, peft 0.22.0, scikit-learn 1.8.0, numpy 2.3.5, scipy 1.17.0, pandas 3.0.1, matplotlib 3.10.8; separate transformers 4.46 note for GENERanno/DNABERT-2).
 - Added `data2/accessions.tsv`: fixed 1,500 unique primary RefSeq plasmid accessions with host genus, assembly accession, biosample and metadata (snapshot of the input set).
@@ -57,7 +57,7 @@ Date: 2026-12-16. Scope: formatting, metadata, citation verification and consist
 - `paper/NUMBER_PROVENANCE_diff_v0.8.md`, updated `NUMBER_PROVENANCE.md`
 - `paper/change_log_v0.8.md`, `paper/submission_checklist_v0.8.md`, `paper/biorxiv_submission_package.md`
 - `paper/_tmp_word/build_docx_v08.py`, `make_draft_v08.py`, `make_release.py`, `update_prov.py`
-- `requirements.txt`, `release/plasmid-gfm-v0.8.zip`, GitHub commit `ed33e18`
+- `requirements.txt`, `release/plasmid-gfm-v0.8.zip`, GitHub commits `ed33e18` / `42eaebb`
 
 ## 3. Not changed (by rule)
 
