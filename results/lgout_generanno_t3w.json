@@ -1,0 +1,101 @@
+{
+ "tag": "generanno_t3w",
+ "layer": "L28",
+ "n_genera": 22,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 522,
+   "auc": 0.8151010701545779
+  },
+  "Staphylococcus": {
+   "n_test": 512,
+   "auc": 0.826263427734375
+  },
+  "Levilactobacillus": {
+   "n_test": 314,
+   "auc": 0.9153718203578238
+  },
+  "Enterococcus": {
+   "n_test": 300,
+   "auc": 0.7741333333333333
+  },
+  "Acinetobacter": {
+   "n_test": 244,
+   "auc": 0.791722655200215
+  },
+  "Borreliella": {
+   "n_test": 190,
+   "auc": 0.7879224376731302
+  },
+  "Escherichia": {
+   "n_test": 146,
+   "auc": 0.8029649089885532
+  },
+  "Lactococcus": {
+   "n_test": 132,
+   "auc": 0.8094582185491277
+  },
+  "Lactiplantibacillus": {
+   "n_test": 98,
+   "auc": 0.7896709704289879
+  },
+  "Lacticaseibacillus": {
+   "n_test": 96,
+   "auc": 0.8355034722222222
+  },
+  "Pediococcus": {
+   "n_test": 94,
+   "auc": 0.8976912630149388
+  },
+  "Citrobacter": {
+   "n_test": 86,
+   "auc": 0.7614926987560844
+  },
+  "Clostridium": {
+   "n_test": 86,
+   "auc": 0.6400757166035695
+  },
+  "Enterobacter": {
+   "n_test": 78,
+   "auc": 0.8379355687047995
+  },
+  "Borrelia": {
+   "n_test": 72,
+   "auc": 0.900462962962963
+  },
+  "Bacillus": {
+   "n_test": 62,
+   "auc": 0.6909469302809572
+  },
+  "Pseudomonas": {
+   "n_test": 46,
+   "auc": 0.8676748582230625
+  },
+  "Streptococcus": {
+   "n_test": 46,
+   "auc": 0.8809073724007561
+  },
+  "Weissella": {
+   "n_test": 46,
+   "auc": 0.8544423440453686
+  },
+  "Salmonella": {
+   "n_test": 42,
+   "auc": 0.8684807256235827
+  },
+  "Lactobacillus": {
+   "n_test": 42,
+   "auc": 0.9863945578231292
+  },
+  "Limosilactobacillus": {
+   "n_test": 42,
+   "auc": 0.5034013605442177
+  }
+ },
+ "summary": {
+  "mean": 0.8108190306193535,
+  "std": 0.09897705102641903,
+  "min": 0.5034013605442177,
+  "worst": "Limosilactobacillus"
+ }
+}

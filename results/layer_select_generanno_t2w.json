@@ -1,0 +1,105 @@
+{
+ "tag": "generanno_t2w",
+ "tsv": "data2/t2w.tsv",
+ "emb": "results/generanno_t2w.npz",
+ "layers": [
+  "L12",
+  "L18",
+  "L24",
+  "L28"
+ ],
+ "n_train_genera": 99,
+ "n_holdout_genera": 7,
+ "layer_selection": {
+  "L12": {
+   "val_auroc_mean": 0.7640888683305389,
+   "holdout_mean": 0.7653732546591188,
+   "holdout_min": 0.6598724048442908,
+   "holdout_per_genus": {
+    "Klebsiella": 0.7710353185595568,
+    "Staphylococcus": 0.6598724048442908,
+    "Enterococcus": 0.6832098765432099,
+    "Levilactobacillus": 0.8722448979591837,
+    "Acinetobacter": 0.7457777777777778,
+    "Escherichia": 0.8539079620160702,
+    "Borreliella": 0.7715645449137418
+   }
+  },
+  "L18": {
+   "val_auroc_mean": 0.7636002282650161,
+   "holdout_mean": 0.7526033306047264,
+   "holdout_min": 0.6138083910034602,
+   "holdout_per_genus": {
+    "Klebsiella": 0.7976540858725761,
+    "Staphylococcus": 0.6138083910034602,
+    "Enterococcus": 0.6309876543209876,
+    "Levilactobacillus": 0.9971428571428571,
+    "Acinetobacter": 0.6241777777777777,
+    "Escherichia": 0.7823228634039446,
+    "Borreliella": 0.8221296847114813
+   }
+  },
+  "L24": {
+   "val_auroc_mean": 0.7917409286309055,
+   "holdout_mean": 0.7605635728297241,
+   "holdout_min": 0.6245674740484429,
+   "holdout_per_genus": {
+    "Klebsiella": 0.8150536703601108,
+    "Staphylococcus": 0.6245674740484429,
+    "Enterococcus": 0.7076543209876545,
+    "Levilactobacillus": 0.8626530612244898,
+    "Acinetobacter": 0.6983111111111112,
+    "Escherichia": 0.8429510591672754,
+    "Borreliella": 0.7727543129089828
+   }
+  },
+  "L28": {
+   "val_auroc_mean": 0.7760775755448248,
+   "holdout_mean": 0.7860943813552372,
+   "holdout_min": 0.664,
+   "holdout_per_genus": {
+    "Klebsiella": 0.7961824792243767,
+    "Staphylococcus": 0.7633001730103807,
+    "Enterococcus": 0.7837037037037037,
+    "Levilactobacillus": 0.8593877551020409,
+    "Acinetobacter": 0.664,
+    "Escherichia": 0.7764791818845873,
+    "Borreliella": 0.8596073765615705
+   }
+  }
+ },
+ "fixed_L12": {
+  "val_auroc_mean": 0.7640888683305389,
+  "holdout_mean": 0.7653732546591188,
+  "holdout_min": 0.6598724048442908,
+  "holdout_per_genus": {
+   "Klebsiella": 0.7710353185595568,
+   "Staphylococcus": 0.6598724048442908,
+   "Enterococcus": 0.6832098765432099,
+   "Levilactobacillus": 0.8722448979591837,
+   "Acinetobacter": 0.7457777777777778,
+   "Escherichia": 0.8539079620160702,
+   "Borreliella": 0.7715645449137418
+  }
+ },
+ "legacy_best_on_holdout": {
+  "layer": "L28",
+  "holdout_mean": 0.7860943813552372,
+  "holdout_min": 0.664,
+  "note": "reported only for transparency; do NOT use for headline numbers"
+ },
+ "selected_by_validation": {
+  "layer": "L24",
+  "holdout_mean": 0.7605635728297241,
+  "holdout_min": 0.6245674740484429,
+  "holdout_per_genus": {
+   "Klebsiella": 0.8150536703601108,
+   "Staphylococcus": 0.6245674740484429,
+   "Enterococcus": 0.7076543209876545,
+   "Levilactobacillus": 0.8626530612244898,
+   "Acinetobacter": 0.6983111111111112,
+   "Escherichia": 0.8429510591672754,
+   "Borreliella": 0.7727543129089828
+  }
+ }
+}

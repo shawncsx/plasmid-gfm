@@ -1,0 +1,121 @@
+{
+ "tag": "dna2k_t1w",
+ "layer": "L12",
+ "n_genera": 27,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 1074,
+   "auc": 0.6465292732575277
+  },
+  "Levilactobacillus": {
+   "n_test": 792,
+   "auc": 0.8235989950005103
+  },
+  "Enterococcus": {
+   "n_test": 654,
+   "auc": 0.6165399470676803
+  },
+  "Staphylococcus": {
+   "n_test": 572,
+   "auc": 0.5935742579099224
+  },
+  "Escherichia": {
+   "n_test": 228,
+   "auc": 0.7392659279778394
+  },
+  "Lactiplantibacillus": {
+   "n_test": 180,
+   "auc": 0.7965432098765431
+  },
+  "Pediococcus": {
+   "n_test": 154,
+   "auc": 0.6899983133749368
+  },
+  "Acinetobacter": {
+   "n_test": 148,
+   "auc": 0.5292184075967861
+  },
+  "Lactococcus": {
+   "n_test": 144,
+   "auc": 0.7083333333333334
+  },
+  "Lacticaseibacillus": {
+   "n_test": 114,
+   "auc": 0.7017543859649122
+  },
+  "Xanthomonas": {
+   "n_test": 106,
+   "auc": 0.5909576361694554
+  },
+  "Citrobacter": {
+   "n_test": 90,
+   "auc": 0.788641975308642
+  },
+  "Limosilactobacillus": {
+   "n_test": 86,
+   "auc": 0.7333693888588426
+  },
+  "Enterobacter": {
+   "n_test": 80,
+   "auc": 0.7262500000000001
+  },
+  "Clostridium": {
+   "n_test": 80,
+   "auc": 0.5409375
+  },
+  "Salmonella": {
+   "n_test": 78,
+   "auc": 0.6837606837606838
+  },
+  "Pseudomonas": {
+   "n_test": 72,
+   "auc": 0.5756172839506173
+  },
+  "Mycobacterium": {
+   "n_test": 72,
+   "auc": 0.5941358024691358
+  },
+  "Weissella": {
+   "n_test": 70,
+   "auc": 0.8653061224489795
+  },
+  "Edwardsiella": {
+   "n_test": 70,
+   "auc": 0.8359183673469388
+  },
+  "Bacteroides": {
+   "n_test": 68,
+   "auc": 0.7456747404844292
+  },
+  "Bacillus": {
+   "n_test": 64,
+   "auc": 0.5908203125
+  },
+  "Neisseria": {
+   "n_test": 64,
+   "auc": 0.634765625
+  },
+  "Mycolicibacterium": {
+   "n_test": 58,
+   "auc": 0.6183115338882283
+  },
+  "Erwinia": {
+   "n_test": 56,
+   "auc": 0.6466836734693878
+  },
+  "Aeromonas": {
+   "n_test": 50,
+   "auc": 0.3216
+  },
+  "Lactobacillus": {
+   "n_test": 44,
+   "auc": 0.7892561983471075
+  }
+ },
+ "summary": {
+  "mean": 0.6713838109393495,
+  "std": 0.11434888496751437,
+  "min": 0.3216,
+  "worst": "Aeromonas"
+ }
+}

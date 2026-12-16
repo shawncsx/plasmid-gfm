@@ -1,0 +1,26 @@
+{
+ "per_genus": {
+  "Acinetobacter": 0.7441,
+  "Borreliella": 0.8156,
+  "Enterococcus": 0.7665,
+  "Escherichia": 0.8345,
+  "Klebsiella": 0.8759,
+  "Levilactobacillus": 0.9223,
+  "Staphylococcus": 0.8491
+ },
+ "mean": 0.8297,
+ "min": 0.7441,
+ "task": "T3",
+ "init": "base",
+ "steps": 3000,
+ "bs": 4,
+ "lr_lora": 0.0001,
+ "lr_head": 0.001,
+ "layer": 12,
+ "maxlen": 2048,
+ "seed": 1,
+ "n_train": 1924,
+ "n_test": 2228,
+ "tsv": "/path/to/plasmid_gfm_pilot/data2/t3w.tsv",
+ "fasta": "/path/to/plasmid_gfm_pilot/data2/t3w.fasta"
+}

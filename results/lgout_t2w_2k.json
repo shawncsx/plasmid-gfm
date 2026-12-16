@@ -1,0 +1,69 @@
+{
+ "tag": "t2w_2k",
+ "layer": "L12",
+ "n_genera": 14,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 304,
+   "auc": 0.9296658587257617
+  },
+  "Staphylococcus": {
+   "n_test": 272,
+   "auc": 0.8693771626297578
+  },
+  "Enterococcus": {
+   "n_test": 180,
+   "auc": 0.8097530864197531
+  },
+  "Acinetobacter": {
+   "n_test": 150,
+   "auc": 0.8389333333333333
+  },
+  "Levilactobacillus": {
+   "n_test": 140,
+   "auc": 0.9824489795918366
+  },
+  "Borreliella": {
+   "n_test": 82,
+   "auc": 0.7543129089827484
+  },
+  "Escherichia": {
+   "n_test": 74,
+   "auc": 0.9225712198685172
+  },
+  "Lactococcus": {
+   "n_test": 64,
+   "auc": 0.880859375
+  },
+  "Lacticaseibacillus": {
+   "n_test": 50,
+   "auc": 0.792
+  },
+  "Enterobacter": {
+   "n_test": 50,
+   "auc": 0.8928
+  },
+  "Citrobacter": {
+   "n_test": 48,
+   "auc": 0.9010416666666667
+  },
+  "Lactiplantibacillus": {
+   "n_test": 46,
+   "auc": 0.8846880907372401
+  },
+  "Clostridium": {
+   "n_test": 46,
+   "auc": 0.718336483931947
+  },
+  "Pediococcus": {
+   "n_test": 44,
+   "auc": 0.9152892561983471
+  }
+ },
+ "summary": {
+  "mean": 0.8637198158632792,
+  "std": 0.07038115624112538,
+  "min": 0.718336483931947,
+  "worst": "Clostridium"
+ }
+}

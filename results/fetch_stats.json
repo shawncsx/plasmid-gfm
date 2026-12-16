@@ -1,0 +1,9 @@
+{
+ "term": "(plasmid[Title] AND \"complete sequence\"[Title]) AND (\"2025/11/30\"[PDAT] : \"2026/12/16\"[PDAT]) AND srcdb_refseq[PROP] AND 2000:200000[SLEN]",
+ "count": 6404,
+ "n_ids": 6404,
+ "fasta_records": 6154,
+ "feature_records": 5854,
+ "elapsed_fasta_s": 1262.6,
+ "elapsed_features_s": 235.1
+}

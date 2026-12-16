@@ -1,0 +1,121 @@
+{
+ "tag": "generanno_t1w",
+ "layer": "L28",
+ "n_genera": 27,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 1074,
+   "auc": 0.8407855906841581
+  },
+  "Levilactobacillus": {
+   "n_test": 792,
+   "auc": 0.9573481022344659
+  },
+  "Enterococcus": {
+   "n_test": 654,
+   "auc": 0.8639751610881987
+  },
+  "Staphylococcus": {
+   "n_test": 572,
+   "auc": 0.927441439679202
+  },
+  "Escherichia": {
+   "n_test": 228,
+   "auc": 0.8674592182209911
+  },
+  "Lactiplantibacillus": {
+   "n_test": 180,
+   "auc": 0.9066666666666666
+  },
+  "Pediococcus": {
+   "n_test": 154,
+   "auc": 0.9121268342047563
+  },
+  "Acinetobacter": {
+   "n_test": 148,
+   "auc": 0.7658875091307524
+  },
+  "Lactococcus": {
+   "n_test": 144,
+   "auc": 0.9685570987654321
+  },
+  "Lacticaseibacillus": {
+   "n_test": 114,
+   "auc": 0.9267466912896275
+  },
+  "Xanthomonas": {
+   "n_test": 106,
+   "auc": 0.8964044143823424
+  },
+  "Citrobacter": {
+   "n_test": 90,
+   "auc": 0.9402469135802469
+  },
+  "Limosilactobacillus": {
+   "n_test": 86,
+   "auc": 0.9237425635478638
+  },
+  "Enterobacter": {
+   "n_test": 80,
+   "auc": 0.921875
+  },
+  "Clostridium": {
+   "n_test": 80,
+   "auc": 0.8734375
+  },
+  "Salmonella": {
+   "n_test": 78,
+   "auc": 0.8731097961867192
+  },
+  "Pseudomonas": {
+   "n_test": 72,
+   "auc": 0.8194444444444445
+  },
+  "Mycobacterium": {
+   "n_test": 72,
+   "auc": 0.8649691358024691
+  },
+  "Weissella": {
+   "n_test": 70,
+   "auc": 0.9779591836734693
+  },
+  "Edwardsiella": {
+   "n_test": 70,
+   "auc": 0.8653061224489796
+  },
+  "Bacteroides": {
+   "n_test": 68,
+   "auc": 0.6505190311418685
+  },
+  "Bacillus": {
+   "n_test": 64,
+   "auc": 0.8671875
+  },
+  "Neisseria": {
+   "n_test": 64,
+   "auc": 0.7763671875
+  },
+  "Mycolicibacterium": {
+   "n_test": 58,
+   "auc": 0.9131985731272294
+  },
+  "Erwinia": {
+   "n_test": 56,
+   "auc": 0.9056122448979592
+  },
+  "Aeromonas": {
+   "n_test": 50,
+   "auc": 0.8784000000000001
+  },
+  "Lactobacillus": {
+   "n_test": 44,
+   "auc": 0.9235537190082644
+  }
+ },
+ "summary": {
+  "mean": 0.8817899126557818,
+  "std": 0.06762516609587477,
+  "min": 0.6505190311418685,
+  "worst": "Bacteroides"
+ }
+}

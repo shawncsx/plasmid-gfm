@@ -1,0 +1,13 @@
+{
+ "n": 2186,
+ "train": 1.0,
+ "Klebsiella": 0.694,
+ "Staphylococcus": 0.49,
+ "Enterococcus": 0.534,
+ "Levilactobacillus": 0.849,
+ "Acinetobacter": 0.679,
+ "Escherichia": 0.699,
+ "Borreliella": 0.594,
+ "mean": 0.648,
+ "min": 0.49
+}

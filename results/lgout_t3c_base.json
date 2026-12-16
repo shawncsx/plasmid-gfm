@@ -1,0 +1,41 @@
+{
+ "tag": "t3c_base",
+ "layer": "L12",
+ "n_genera": 7,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 392,
+   "auc": 0.9593398583923365
+  },
+  "Enterococcus": {
+   "n_test": 340,
+   "auc": 0.894083044982699
+  },
+  "Staphylococcus": {
+   "n_test": 314,
+   "auc": 0.8406020528216155
+  },
+  "Acinetobacter": {
+   "n_test": 124,
+   "auc": 0.8277835587929241
+  },
+  "Escherichia": {
+   "n_test": 124,
+   "auc": 0.8865764828303849
+  },
+  "Citrobacter": {
+   "n_test": 64,
+   "auc": 0.9580078125
+  },
+  "Enterobacter": {
+   "n_test": 50,
+   "auc": 0.9568
+  }
+ },
+ "summary": {
+  "mean": 0.9033132586171372,
+  "std": 0.052090653131838194,
+  "min": 0.8277835587929241,
+  "worst": "Acinetobacter"
+ }
+}

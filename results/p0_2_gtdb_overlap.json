@@ -1,0 +1,52 @@
+{
+ "gtdb_file": "bac120_metadata_r220.tsv.gz",
+ "n_rows_with_genus": 584382,
+ "n_rows_rep": 107235,
+ "n_gtdb_genera": 23112,
+ "n_gtdb_rep_genera": 23112,
+ "tasks": {
+  "T1": {
+   "n_eligible": 77,
+   "in_gtdb_any": 70,
+   "in_gtdb_rep": 70,
+   "not_in_gtdb_genus": [
+    "Delftia",
+    "Faucicola",
+    "Mycolicibacterium",
+    "Paenarthrobacter",
+    "Pseudolactococcus",
+    "Segatella",
+    "Shigella"
+   ],
+   "frac_in_gtdb_any": 0.9090909090909091
+  },
+  "T2": {
+   "n_eligible": 62,
+   "in_gtdb_any": 58,
+   "in_gtdb_rep": 58,
+   "not_in_gtdb_genus": [
+    "Mycolicibacterium",
+    "Paenarthrobacter",
+    "Pseudolactococcus",
+    "Segatella"
+   ],
+   "frac_in_gtdb_any": 0.9354838709677419
+  },
+  "T3": {
+   "n_eligible": 73,
+   "in_gtdb_any": 65,
+   "in_gtdb_rep": 65,
+   "not_in_gtdb_genus": [
+    "Candidatus",
+    "Delftia",
+    "Faucicola",
+    "Mycolicibacterium",
+    "Paenarthrobacter",
+    "Pseudolactococcus",
+    "Segatella",
+    "Shigella"
+   ],
+   "frac_in_gtdb_any": 0.8904109589041096
+  }
+ }
+}

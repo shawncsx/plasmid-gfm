@@ -1,0 +1,121 @@
+{
+ "tag": "t1w_v4filt",
+ "layer": "L12",
+ "n_genera": 27,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 1074,
+   "auc": 0.8729717826812174
+  },
+  "Levilactobacillus": {
+   "n_test": 792,
+   "auc": 0.8957886950311191
+  },
+  "Enterococcus": {
+   "n_test": 654,
+   "auc": 0.8706524890347802
+  },
+  "Staphylococcus": {
+   "n_test": 572,
+   "auc": 0.950058682576165
+  },
+  "Escherichia": {
+   "n_test": 228,
+   "auc": 0.8728070175438597
+  },
+  "Lactiplantibacillus": {
+   "n_test": 180,
+   "auc": 0.9259259259259259
+  },
+  "Pediococcus": {
+   "n_test": 154,
+   "auc": 0.9421487603305785
+  },
+  "Acinetobacter": {
+   "n_test": 148,
+   "auc": 0.8086194302410519
+  },
+  "Lactococcus": {
+   "n_test": 144,
+   "auc": 0.9531249999999999
+  },
+  "Lacticaseibacillus": {
+   "n_test": 114,
+   "auc": 0.9012003693444137
+  },
+  "Xanthomonas": {
+   "n_test": 106,
+   "auc": 0.8469206123175508
+  },
+  "Citrobacter": {
+   "n_test": 90,
+   "auc": 0.9753086419753086
+  },
+  "Limosilactobacillus": {
+   "n_test": 86,
+   "auc": 0.9421308815575987
+  },
+  "Enterobacter": {
+   "n_test": 80,
+   "auc": 0.869375
+  },
+  "Clostridium": {
+   "n_test": 80,
+   "auc": 0.8796875
+  },
+  "Salmonella": {
+   "n_test": 78,
+   "auc": 0.8468113083497699
+  },
+  "Pseudomonas": {
+   "n_test": 72,
+   "auc": 0.7908950617283951
+  },
+  "Mycobacterium": {
+   "n_test": 72,
+   "auc": 0.8703703703703703
+  },
+  "Weissella": {
+   "n_test": 70,
+   "auc": 0.923265306122449
+  },
+  "Edwardsiella": {
+   "n_test": 70,
+   "auc": 0.7861224489795919
+  },
+  "Bacteroides": {
+   "n_test": 68,
+   "auc": 0.7794117647058824
+  },
+  "Bacillus": {
+   "n_test": 64,
+   "auc": 0.8447265625
+  },
+  "Neisseria": {
+   "n_test": 64,
+   "auc": 0.6513671875
+  },
+  "Mycolicibacterium": {
+   "n_test": 58,
+   "auc": 0.9131985731272294
+  },
+  "Erwinia": {
+   "n_test": 56,
+   "auc": 0.9897959183673469
+  },
+  "Aeromonas": {
+   "n_test": 50,
+   "auc": 0.8768
+  },
+  "Lactobacillus": {
+   "n_test": 44,
+   "auc": 0.9070247933884298
+  }
+ },
+ "summary": {
+  "mean": 0.8772781512481124,
+  "std": 0.07032006151369292,
+  "min": 0.6513671875,
+  "worst": "Neisseria"
+ }
+}

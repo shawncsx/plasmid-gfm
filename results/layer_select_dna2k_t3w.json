@@ -1,0 +1,75 @@
+{
+ "tag": "dna2k_t3w",
+ "tsv": "data2/t3w.tsv",
+ "emb": "results/dna2k_t3w.npz",
+ "layers": [
+  "L6",
+  "L12"
+ ],
+ "n_train_genera": 103,
+ "n_holdout_genera": 7,
+ "layer_selection": {
+  "L6": {
+   "val_auroc_mean": 0.611008725076031,
+   "holdout_mean": 0.5969239454839836,
+   "holdout_min": 0.3108062744140625,
+   "holdout_per_genus": {
+    "Klebsiella": 0.6605231866825207,
+    "Staphylococcus": 0.3108062744140625,
+    "Enterococcus": 0.5825333333333333,
+    "Levilactobacillus": 0.696295995780762,
+    "Acinetobacter": 0.6171728030099436,
+    "Escherichia": 0.6325764683805593,
+    "Borreliella": 0.6785595567867035
+   }
+  },
+  "L12": {
+   "val_auroc_mean": 0.5552416780360419,
+   "holdout_mean": 0.6048593333777041,
+   "holdout_min": 0.493560791015625,
+   "holdout_per_genus": {
+    "Klebsiella": 0.6474141600974735,
+    "Staphylococcus": 0.493560791015625,
+    "Enterococcus": 0.5988888888888889,
+    "Levilactobacillus": 0.8029128970749321,
+    "Acinetobacter": 0.5094732598763774,
+    "Escherichia": 0.5588290486019891,
+    "Borreliella": 0.6229362880886427
+   }
+  }
+ },
+ "fixed_L12": {
+  "val_auroc_mean": 0.5552416780360419,
+  "holdout_mean": 0.6048593333777041,
+  "holdout_min": 0.493560791015625,
+  "holdout_per_genus": {
+   "Klebsiella": 0.6474141600974735,
+   "Staphylococcus": 0.493560791015625,
+   "Enterococcus": 0.5988888888888889,
+   "Levilactobacillus": 0.8029128970749321,
+   "Acinetobacter": 0.5094732598763774,
+   "Escherichia": 0.5588290486019891,
+   "Borreliella": 0.6229362880886427
+  }
+ },
+ "legacy_best_on_holdout": {
+  "layer": "L12",
+  "holdout_mean": 0.6048593333777041,
+  "holdout_min": 0.493560791015625,
+  "note": "reported only for transparency; do NOT use for headline numbers"
+ },
+ "selected_by_validation": {
+  "layer": "L6",
+  "holdout_mean": 0.5969239454839836,
+  "holdout_min": 0.3108062744140625,
+  "holdout_per_genus": {
+   "Klebsiella": 0.6605231866825207,
+   "Staphylococcus": 0.3108062744140625,
+   "Enterococcus": 0.5825333333333333,
+   "Levilactobacillus": 0.696295995780762,
+   "Acinetobacter": 0.6171728030099436,
+   "Escherichia": 0.6325764683805593,
+   "Borreliella": 0.6785595567867035
+  }
+ }
+}

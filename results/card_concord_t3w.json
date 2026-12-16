@@ -1,0 +1,734 @@
+{
+ "n": 4152,
+ "n_conc": 2326,
+ "models": {
+  "frozen": {
+   "orig": {
+    "Klebsiella": 0.862,
+    "Staphylococcus": 0.723,
+    "Enterococcus": 0.765,
+    "Levilactobacillus": 0.882,
+    "Acinetobacter": 0.679,
+    "Escherichia": 0.784,
+    "Borreliella": 0.736
+   },
+   "conc": {
+    "Klebsiella": 0.896,
+    "Staphylococcus": 0.732,
+    "Enterococcus": 0.789,
+    "Acinetobacter": 0.765,
+    "Escherichia": 0.805
+   },
+   "orig_mean": 0.776,
+   "orig_min": 0.679,
+   "conc_mean": 0.797,
+   "conc_min": 0.732
+  },
+  "v4": {
+   "orig": {
+    "Klebsiella": 0.911,
+    "Staphylococcus": 0.823,
+    "Enterococcus": 0.713,
+    "Levilactobacillus": 0.906,
+    "Acinetobacter": 0.876,
+    "Escherichia": 0.869,
+    "Borreliella": 0.86
+   },
+   "conc": {
+    "Klebsiella": 0.933,
+    "Staphylococcus": 0.862,
+    "Enterococcus": 0.74,
+    "Acinetobacter": 0.933,
+    "Escherichia": 0.882
+   },
+   "orig_mean": 0.851,
+   "orig_min": 0.713,
+   "conc_mean": 0.87,
+   "conc_min": 0.74
+  },
+  "v4filt": {
+   "orig": {
+    "Klebsiella": 0.855,
+    "Staphylococcus": 0.682,
+    "Enterococcus": 0.728,
+    "Levilactobacillus": 0.919,
+    "Acinetobacter": 0.724,
+    "Escherichia": 0.828,
+    "Borreliella": 0.783
+   },
+   "conc": {
+    "Klebsiella": 0.926,
+    "Staphylococcus": 0.807,
+    "Enterococcus": 0.639,
+    "Acinetobacter": 0.838,
+    "Escherichia": 0.949
+   },
+   "orig_mean": 0.788,
+   "orig_min": 0.682,
+   "conc_mean": 0.832,
+   "conc_min": 0.639
+  }
+ },
+ "concordance_by_genus": {
+  "Acinetobacter": {
+   "n": 244,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.21,
+   "neg_clean": 0.96
+  },
+  "Aeromonas": {
+   "n": 32,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.25,
+   "neg_clean": 1.0
+  },
+  "Agrobacterium": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Aminobacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Apilactobacillus": {
+   "n": 12,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Aquincola": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Azonexus": {
+   "n": 6,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Bacillus": {
+   "n": 62,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.06,
+   "neg_clean": 0.9
+  },
+  "Bacteroides": {
+   "n": 24,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Bifidobacterium": {
+   "n": 34,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Bombilactobacillus": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Bordetella": {
+   "n": 12,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Borrelia": {
+   "n": 72,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Borreliella": {
+   "n": 190,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Brucella": {
+   "n": 22,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.18,
+   "neg_clean": 1.0
+  },
+  "Candidatus": {
+   "n": 20,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.4,
+   "neg_clean": 1.0
+  },
+  "Carnobacterium": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Cereibacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Chryseobacterium": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Citrobacter": {
+   "n": 86,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.23,
+   "neg_clean": 1.0
+  },
+  "Clavibacter": {
+   "n": 10,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Clostridium": {
+   "n": 86,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.05,
+   "neg_clean": 0.95
+  },
+  "Comamonas": {
+   "n": 10,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Corynebacterium": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Cronobacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Devosia": {
+   "n": 2,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 0.0
+  },
+  "Dyadobacter": {
+   "n": 2,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Edwardsiella": {
+   "n": 18,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.33,
+   "neg_clean": 1.0
+  },
+  "Empedobacter": {
+   "n": 18,
+   "pos_cov_med": 0.99,
+   "pos_confirmed": 0.56,
+   "neg_clean": 1.0
+  },
+  "Emticicia": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Enterobacter": {
+   "n": 78,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.31,
+   "neg_clean": 1.0
+  },
+  "Enterococcus": {
+   "n": 300,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.34,
+   "neg_clean": 0.95
+  },
+  "Erwinia": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Escherichia": {
+   "n": 146,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.3,
+   "neg_clean": 0.96
+  },
+  "Eubacterium": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Fusobacterium": {
+   "n": 10,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Gemmobacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Glacieibacterium": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Gluconacetobacter": {
+   "n": 2,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Gordonia": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Gulosibacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Helicobacter": {
+   "n": 2,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Hymenobacter": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Kitasatospora": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Klebsiella": {
+   "n": 522,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.31,
+   "neg_clean": 1.0
+  },
+  "Lacticaseibacillus": {
+   "n": 96,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Lactiplantibacillus": {
+   "n": 98,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 0.98
+  },
+  "Lactobacillus": {
+   "n": 42,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Lactococcus": {
+   "n": 132,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.06,
+   "neg_clean": 0.97
+  },
+  "Leptospira": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Leptotrichia": {
+   "n": 2,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Leuconostoc": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Levilactobacillus": {
+   "n": 314,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Ligilactobacillus": {
+   "n": 20,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Limosilactobacillus": {
+   "n": 42,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.05,
+   "neg_clean": 1.0
+  },
+  "Liquorilactobacillus": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Loigolactobacillus": {
+   "n": 10,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "MAG:": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Mammaliicoccus": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Methylobacterium": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Methyloraptor": {
+   "n": 6,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Methylorubrum": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Microbulbifer": {
+   "n": 24,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Morganella": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Mycobacterium": {
+   "n": 22,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 0.82
+  },
+  "Mycolicibacterium": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Neisseria": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Neotabrizicola": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Parabacteroides": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.25,
+   "neg_clean": 1.0
+  },
+  "Paracoccus": {
+   "n": 6,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Parageobacillus": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Parahaemophilus": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Pediococcus": {
+   "n": 94,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Phaeobacter": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Phocaeicola": {
+   "n": 18,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.11,
+   "neg_clean": 1.0
+  },
+  "Prescottella": {
+   "n": 12,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Priestia": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Proteus": {
+   "n": 12,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Providencia": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.25,
+   "neg_clean": 1.0
+  },
+  "Pseudomonas": {
+   "n": 46,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.17,
+   "neg_clean": 1.0
+  },
+  "Psychrobacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Rhodobacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Rickettsia": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Riemerella": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Roseobacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Rubrivivax": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Runella": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Salipiger": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Salmonella": {
+   "n": 42,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.24,
+   "neg_clean": 1.0
+  },
+  "Secundilactobacillus": {
+   "n": 32,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Sediminicoccus": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Shigella": {
+   "n": 4,
+   "pos_cov_med": 0.5,
+   "pos_confirmed": 0.5,
+   "neg_clean": 1.0
+  },
+  "Sphingobium": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Spirosoma": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Sporomusa": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Staphylococcus": {
+   "n": 512,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.18,
+   "neg_clean": 0.94
+  },
+  "Streptococcus": {
+   "n": 46,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.04,
+   "neg_clean": 1.0
+  },
+  "Streptomyces": {
+   "n": 24,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Sulfitobacter": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Sulfurospirillum": {
+   "n": 12,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Tenacibaculum": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Thermus": {
+   "n": 2,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Thiothrix": {
+   "n": 16,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Tritonibacter": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Vibrio": {
+   "n": 26,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Weissella": {
+   "n": 46,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Xanthomonas": {
+   "n": 14,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Xenorhabdus": {
+   "n": 4,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Yoonia": {
+   "n": 6,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  },
+  "Zymomonas": {
+   "n": 8,
+   "pos_cov_med": 0.0,
+   "pos_confirmed": 0.0,
+   "neg_clean": 1.0
+  }
+ }
+}

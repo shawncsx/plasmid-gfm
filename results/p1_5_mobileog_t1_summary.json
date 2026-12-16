@@ -1,0 +1,1050 @@
+{
+ "tag": "t1m_2k",
+ "hits_tsv": "mobileog/mobileog_hits.tsv",
+ "n_plasmids": 1335,
+ "n_windows": 9336,
+ "n_pos": 4668,
+ "n_neg": 4668,
+ "mean_cov_pos": 0.980921603943027,
+ "mean_cov_neg": 0.0004920620076647123,
+ "per_genus": {
+  "Achromobacter": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Acidithiobacillus": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Acinetobacter": {
+   "n": 306,
+   "pos": 153,
+   "neg": 153,
+   "holdout7": true
+  },
+  "Aeromonas": {
+   "n": 66,
+   "pos": 33,
+   "neg": 33,
+   "holdout7": false
+  },
+  "Agrobacterium": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Allocoleopsis": {
+   "n": 24,
+   "pos": 12,
+   "neg": 12,
+   "holdout7": false
+  },
+  "Aminobacter": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Apilactobacillus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Aquincola": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Aquipseudomonas": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Aquisphaera": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Arsenophonus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Azonexus": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Bacillus": {
+   "n": 228,
+   "pos": 114,
+   "neg": 114,
+   "holdout7": false
+  },
+  "Bacteroides": {
+   "n": 134,
+   "pos": 67,
+   "neg": 67,
+   "holdout7": false
+  },
+  "Bartonella": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Bifidobacterium": {
+   "n": 64,
+   "pos": 32,
+   "neg": 32,
+   "holdout7": false
+  },
+  "Bordetella": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Borrelia": {
+   "n": 144,
+   "pos": 72,
+   "neg": 72,
+   "holdout7": false
+  },
+  "Borreliella": {
+   "n": 406,
+   "pos": 203,
+   "neg": 203,
+   "holdout7": true
+  },
+  "Brevibacillus": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Brucella": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Campylobacter": {
+   "n": 24,
+   "pos": 12,
+   "neg": 12,
+   "holdout7": false
+  },
+  "Candidatus": {
+   "n": 32,
+   "pos": 16,
+   "neg": 16,
+   "holdout7": false
+  },
+  "Carnobacterium": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Cereibacter": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Chryseobacterium": {
+   "n": 18,
+   "pos": 9,
+   "neg": 9,
+   "holdout7": false
+  },
+  "Citrobacter": {
+   "n": 120,
+   "pos": 60,
+   "neg": 60,
+   "holdout7": false
+  },
+  "Clavibacter": {
+   "n": 34,
+   "pos": 17,
+   "neg": 17,
+   "holdout7": false
+  },
+  "Clostridioides": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Clostridium": {
+   "n": 178,
+   "pos": 89,
+   "neg": 89,
+   "holdout7": false
+  },
+  "Comamonas": {
+   "n": 18,
+   "pos": 9,
+   "neg": 9,
+   "holdout7": false
+  },
+  "Corynebacterium": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Crinalium": {
+   "n": 18,
+   "pos": 9,
+   "neg": 9,
+   "holdout7": false
+  },
+  "Cronobacter": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Curtobacterium": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Cyanobacterium": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Desulfomicrobium": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Devosia": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Duncaniella": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Dyadobacter": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Edwardsiella": {
+   "n": 60,
+   "pos": 30,
+   "neg": 30,
+   "holdout7": false
+  },
+  "Elizabethkingia": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Empedobacter": {
+   "n": 36,
+   "pos": 18,
+   "neg": 18,
+   "holdout7": false
+  },
+  "Emticicia": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Enterobacter": {
+   "n": 64,
+   "pos": 32,
+   "neg": 32,
+   "holdout7": false
+  },
+  "Enterococcus": {
+   "n": 730,
+   "pos": 365,
+   "neg": 365,
+   "holdout7": true
+  },
+  "Erwinia": {
+   "n": 24,
+   "pos": 12,
+   "neg": 12,
+   "holdout7": false
+  },
+  "Escherichia": {
+   "n": 282,
+   "pos": 141,
+   "neg": 141,
+   "holdout7": true
+  },
+  "Eubacterium": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Euhalothece": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Exiguobacterium": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Fibrisoma": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Frigoriglobus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Fructilactobacillus": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Furfurilactobacillus": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Fusobacterium": {
+   "n": 26,
+   "pos": 13,
+   "neg": 13,
+   "holdout7": false
+  },
+  "Gemmobacter": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Glacieibacterium": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Gluconacetobacter": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Gordonia": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Gottfriedia": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Gulosibacter": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Helicobacter": {
+   "n": 14,
+   "pos": 7,
+   "neg": 7,
+   "holdout7": false
+  },
+  "Hymenobacter": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Kitasatospora": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Klebsiella": {
+   "n": 1268,
+   "pos": 634,
+   "neg": 634,
+   "holdout7": true
+  },
+  "Kribbella": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Lacticaseibacillus": {
+   "n": 230,
+   "pos": 115,
+   "neg": 115,
+   "holdout7": false
+  },
+  "Lactiplantibacillus": {
+   "n": 250,
+   "pos": 125,
+   "neg": 125,
+   "holdout7": false
+  },
+  "Lactobacillus": {
+   "n": 56,
+   "pos": 28,
+   "neg": 28,
+   "holdout7": false
+  },
+  "Lactococcus": {
+   "n": 262,
+   "pos": 131,
+   "neg": 131,
+   "holdout7": false
+  },
+  "Lawsonia": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Leclercia": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Leisingera": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Lentilactobacillus": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Leptolyngbya": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Leptospira": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Leptotrichia": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Leuconostoc": {
+   "n": 50,
+   "pos": 25,
+   "neg": 25,
+   "holdout7": false
+  },
+  "Levilactobacillus": {
+   "n": 842,
+   "pos": 421,
+   "neg": 421,
+   "holdout7": true
+  },
+  "Ligilactobacillus": {
+   "n": 56,
+   "pos": 28,
+   "neg": 28,
+   "holdout7": false
+  },
+  "Limosilactobacillus": {
+   "n": 124,
+   "pos": 62,
+   "neg": 62,
+   "holdout7": false
+  },
+  "Liquorilactobacillus": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Loigolactobacillus": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "MAG:": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Mammaliicoccus": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Marinobacter": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Massilia": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Mesorhizobium": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Methylobacterium": {
+   "n": 16,
+   "pos": 8,
+   "neg": 8,
+   "holdout7": false
+  },
+  "Methylocaldum": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Methyloraptor": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Methylorubrum": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Microbulbifer": {
+   "n": 22,
+   "pos": 11,
+   "neg": 11,
+   "holdout7": false
+  },
+  "Micrococcus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Microcoleus": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Microcystis": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Morganella": {
+   "n": 16,
+   "pos": 8,
+   "neg": 8,
+   "holdout7": false
+  },
+  "Mycetocola": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Mycobacterium": {
+   "n": 50,
+   "pos": 25,
+   "neg": 25,
+   "holdout7": false
+  },
+  "Mycobacteroides": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Mycolicibacterium": {
+   "n": 50,
+   "pos": 25,
+   "neg": 25,
+   "holdout7": false
+  },
+  "Neisseria": {
+   "n": 96,
+   "pos": 48,
+   "neg": 48,
+   "holdout7": false
+  },
+  "Neotabrizicola": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Nocardia": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Nostoc": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Pacificitalea": {
+   "n": 2,
+   "pos": 1,
+   "neg": 1,
+   "holdout7": false
+  },
+  "Pantoea": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Parabacteroides": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Paracoccus": {
+   "n": 22,
+   "pos": 11,
+   "neg": 11,
+   "holdout7": false
+  },
+  "Parageobacillus": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Parahaemophilus": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Parasedimentitalea": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Pectobacterium": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Pediococcus": {
+   "n": 272,
+   "pos": 136,
+   "neg": 136,
+   "holdout7": false
+  },
+  "Peribacillus": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Phaeobacter": {
+   "n": 24,
+   "pos": 12,
+   "neg": 12,
+   "holdout7": false
+  },
+  "Phocaeicola": {
+   "n": 46,
+   "pos": 23,
+   "neg": 23,
+   "holdout7": false
+  },
+  "Photobacterium": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Plesiomonas": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Priestia": {
+   "n": 40,
+   "pos": 20,
+   "neg": 20,
+   "holdout7": false
+  },
+  "Proteus": {
+   "n": 16,
+   "pos": 8,
+   "neg": 8,
+   "holdout7": false
+  },
+  "Providencia": {
+   "n": 24,
+   "pos": 12,
+   "neg": 12,
+   "holdout7": false
+  },
+  "Pseudomonas": {
+   "n": 70,
+   "pos": 35,
+   "neg": 35,
+   "holdout7": false
+  },
+  "Psychrobacillus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Psychrobacter": {
+   "n": 14,
+   "pos": 7,
+   "neg": 7,
+   "holdout7": false
+  },
+  "Rhodobacter": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Rhodococcus": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Rhodopseudomonas": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Rickettsia": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Riemerella": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Roseobacter": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Rubrivivax": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Runella": {
+   "n": 16,
+   "pos": 8,
+   "neg": 8,
+   "holdout7": false
+  },
+  "Salipiger": {
+   "n": 14,
+   "pos": 7,
+   "neg": 7,
+   "holdout7": false
+  },
+  "Salmonella": {
+   "n": 86,
+   "pos": 43,
+   "neg": 43,
+   "holdout7": false
+  },
+  "Secundilactobacillus": {
+   "n": 70,
+   "pos": 35,
+   "neg": 35,
+   "holdout7": false
+  },
+  "Sediminicoccus": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Segatella": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Serratia": {
+   "n": 76,
+   "pos": 38,
+   "neg": 38,
+   "holdout7": false
+  },
+  "Shigella": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Singulisphaera": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Sinorhizobium": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Skermanella": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Sphingobium": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Sphingomonas": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Spiroplasma": {
+   "n": 36,
+   "pos": 18,
+   "neg": 18,
+   "holdout7": false
+  },
+  "Spirosoma": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Sporomusa": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Staphylococcus": {
+   "n": 676,
+   "pos": 338,
+   "neg": 338,
+   "holdout7": true
+  },
+  "Stenotrophomonas": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Streptococcus": {
+   "n": 66,
+   "pos": 33,
+   "neg": 33,
+   "holdout7": false
+  },
+  "Streptomyces": {
+   "n": 22,
+   "pos": 11,
+   "neg": 11,
+   "holdout7": false
+  },
+  "Stutzerimonas": {
+   "n": 10,
+   "pos": 5,
+   "neg": 5,
+   "holdout7": false
+  },
+  "Sulfitobacter": {
+   "n": 32,
+   "pos": 16,
+   "neg": 16,
+   "holdout7": false
+  },
+  "Sulfurospirillum": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Synechococcus": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Tenacibaculum": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Thermus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Thiothrix": {
+   "n": 20,
+   "pos": 10,
+   "neg": 10,
+   "holdout7": false
+  },
+  "Tritonibacter": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Tropicibacter": {
+   "n": 2,
+   "pos": 1,
+   "neg": 1,
+   "holdout7": false
+  },
+  "Vibrio": {
+   "n": 70,
+   "pos": 35,
+   "neg": 35,
+   "holdout7": false
+  },
+  "Vreelandella": {
+   "n": 4,
+   "pos": 2,
+   "neg": 2,
+   "holdout7": false
+  },
+  "Weissella": {
+   "n": 70,
+   "pos": 35,
+   "neg": 35,
+   "holdout7": false
+  },
+  "Xanthomonas": {
+   "n": 100,
+   "pos": 50,
+   "neg": 50,
+   "holdout7": false
+  },
+  "Xenorhabdus": {
+   "n": 12,
+   "pos": 6,
+   "neg": 6,
+   "holdout7": false
+  },
+  "Xylella": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Yersinia": {
+   "n": 6,
+   "pos": 3,
+   "neg": 3,
+   "holdout7": false
+  },
+  "Yoonia": {
+   "n": 8,
+   "pos": 4,
+   "neg": 4,
+   "holdout7": false
+  },
+  "Zymomonas": {
+   "n": 40,
+   "pos": 20,
+   "neg": 20,
+   "holdout7": false
+  },
+  "[Clostridium]": {
+   "n": 14,
+   "pos": 7,
+   "neg": 7,
+   "holdout7": false
+  }
+ }
+}

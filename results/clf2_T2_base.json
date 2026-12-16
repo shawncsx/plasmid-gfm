@@ -1,0 +1,24 @@
+{
+ "per_genus": {
+  "Acinetobacter": 0.8492,
+  "Borreliella": 0.8634,
+  "Enterococcus": 0.8431,
+  "Escherichia": 0.9104,
+  "Klebsiella": 0.9249,
+  "Levilactobacillus": 0.8607,
+  "Staphylococcus": 0.7382
+ },
+ "mean": 0.8557,
+ "min": 0.7382,
+ "task": "T2",
+ "init": "base",
+ "steps": 3000,
+ "bs": 16,
+ "lr_lora": 0.0001,
+ "lr_head": 0.001,
+ "layer": 12,
+ "maxlen": 512,
+ "seed": 0,
+ "n_train": 2010,
+ "n_test": 2532
+}

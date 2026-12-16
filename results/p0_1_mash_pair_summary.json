@@ -1,0 +1,358 @@
+{
+ "n_plasmids_annotated": 1500,
+ "n_plasmid_with_join_assembly": 77,
+ "n_assemblies_screened": 62,
+ "sketch_size": 1000,
+ "method": "mash screen (canonical 21-mer hashes; 1500 individual plasmid sketches vs each matched assembly genome)",
+ "matched_pair": {
+  "n": 77,
+  "ge_0.9": 77,
+  "ge_0.5": 77,
+  "gt_0": 77,
+  "per_genus": {
+   "Gemmobacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Bacillus": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Salipiger": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Mycolicibacterium": {
+    "n_matched": 3,
+    "ge_0.9": 3,
+    "ge_0.5": 3,
+    "gt_0": 3
+   },
+   "Sphingobium": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Fusobacterium": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Methylobacterium": {
+    "n_matched": 4,
+    "ge_0.9": 4,
+    "ge_0.5": 4,
+    "gt_0": 4
+   },
+   "Vibrio": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Providencia": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Empedobacter": {
+    "n_matched": 3,
+    "ge_0.9": 3,
+    "ge_0.5": 3,
+    "gt_0": 3
+   },
+   "Fibrisoma": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Gulosibacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Comamonas": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Apilactobacillus": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Borreliella": {
+    "n_matched": 5,
+    "ge_0.9": 5,
+    "ge_0.5": 5,
+    "gt_0": 5
+   },
+   "Rhodobacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Aquincola": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Bombilactobacillus": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Runella": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Pacificitalea": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Nocardia": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Carnobacterium": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Frigoriglobus": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Allocoleopsis": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Nostoc": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Phocaeicola": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Brevibacillus": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Gluconacetobacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Thiothrix": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Rufibacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Klebsiella": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Acinetobacter": {
+    "n_matched": 4,
+    "ge_0.9": 4,
+    "ge_0.5": 4,
+    "gt_0": 4
+   },
+   "Euhalothece": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Bartonella": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Singulisphaera": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Skermanella": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Emticicia": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Spiroplasma": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Mycetocola": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Crinalium": {
+    "n_matched": 2,
+    "ge_0.9": 2,
+    "ge_0.5": 2,
+    "gt_0": 2
+   },
+   "Leptotrichia": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Psychrobacillus": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Chryseobacterium": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Roseobacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Clavibacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Sulfurospirillum": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Streptomyces": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Methylorubrum": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Spirosoma": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Aquisphaera": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Neotabrizicola": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Sphingomonas": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Parasedimentitalea": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Duncaniella": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Hymenobacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   },
+   "Dyadobacter": {
+    "n_matched": 1,
+    "ge_0.9": 1,
+    "ge_0.5": 1,
+    "gt_0": 1
+   }
+  }
+ },
+ "any_screened_assembly": {
+  "n_matched": 77,
+  "ge_0.9": 77,
+  "ge_0.5": 77,
+  "gt_0": 77
+ },
+ "note": "Bounded to GTDB R220 species-rep assemblies matched by accession/biosample metadata; other corpora (UHGG/AWI-Gen2/gcMeta/IMGG/CGR/HROM/PMDB), phages and internal MAGs are not audited here. No hit means no detectable k-mer containment in audited genomes, not provably unseen."
+}

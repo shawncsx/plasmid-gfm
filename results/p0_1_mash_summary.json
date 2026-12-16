@@ -1,0 +1,10 @@
+{
+ "n_query_plasmids": 1500,
+ "n_assemblies_to_screen": 62,
+ "n_assemblies_downloaded": 62,
+ "n_query_with_screen_hit": 77,
+ "n_query_containment_ge_0.9": 77,
+ "n_query_containment_ge_0.5": 77,
+ "method": "mash screen (canonical 21-mer hashes; 1500 individual plasmid sketches vs each matched assembly genome)",
+ "note": "Bounded to GTDB R220 species-rep assemblies matched by accession/biosample metadata; other corpora (UHGG/AWI-Gen2/gcMeta/IMGG/CGR/HROM/PMDB), phages and internal MAGs are not audited here. No hit means no detectable k-mer containment in audited genomes, not provably unseen."
+}

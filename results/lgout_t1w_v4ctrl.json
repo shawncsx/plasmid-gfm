@@ -1,0 +1,121 @@
+{
+ "tag": "t1w_v4ctrl",
+ "layer": "L12",
+ "n_genera": 27,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 1074,
+   "auc": 0.8728330715160091
+  },
+  "Levilactobacillus": {
+   "n_test": 792,
+   "auc": 0.9502920620344862
+  },
+  "Enterococcus": {
+   "n_test": 654,
+   "auc": 0.8704280410365757
+  },
+  "Staphylococcus": {
+   "n_test": 572,
+   "auc": 0.9223556164115605
+  },
+  "Escherichia": {
+   "n_test": 228,
+   "auc": 0.8989689135118498
+  },
+  "Lactiplantibacillus": {
+   "n_test": 180,
+   "auc": 0.9192592592592592
+  },
+  "Pediococcus": {
+   "n_test": 154,
+   "auc": 0.9202226345083488
+  },
+  "Acinetobacter": {
+   "n_test": 148,
+   "auc": 0.7036157779401022
+  },
+  "Lactococcus": {
+   "n_test": 144,
+   "auc": 0.955054012345679
+  },
+  "Lacticaseibacillus": {
+   "n_test": 114,
+   "auc": 0.9245921822099108
+  },
+  "Xanthomonas": {
+   "n_test": 106,
+   "auc": 0.858312566749733
+  },
+  "Citrobacter": {
+   "n_test": 90,
+   "auc": 0.965432098765432
+  },
+  "Limosilactobacillus": {
+   "n_test": 86,
+   "auc": 0.9399675500270417
+  },
+  "Enterobacter": {
+   "n_test": 80,
+   "auc": 0.896875
+  },
+  "Clostridium": {
+   "n_test": 80,
+   "auc": 0.9140625
+  },
+  "Salmonella": {
+   "n_test": 78,
+   "auc": 0.8698224852071006
+  },
+  "Pseudomonas": {
+   "n_test": 72,
+   "auc": 0.8016975308641976
+  },
+  "Mycobacterium": {
+   "n_test": 72,
+   "auc": 0.7808641975308642
+  },
+  "Weissella": {
+   "n_test": 70,
+   "auc": 0.9787755102040816
+  },
+  "Edwardsiella": {
+   "n_test": 70,
+   "auc": 0.6391836734693878
+  },
+  "Bacteroides": {
+   "n_test": 68,
+   "auc": 0.6565743944636677
+  },
+  "Bacillus": {
+   "n_test": 64,
+   "auc": 0.861328125
+  },
+  "Neisseria": {
+   "n_test": 64,
+   "auc": 0.796875
+  },
+  "Mycolicibacterium": {
+   "n_test": 58,
+   "auc": 0.9155766944114151
+  },
+  "Erwinia": {
+   "n_test": 56,
+   "auc": 0.985969387755102
+  },
+  "Aeromonas": {
+   "n_test": 50,
+   "auc": 0.9359999999999999
+  },
+  "Lactobacillus": {
+   "n_test": 44,
+   "auc": 0.9421487603305785
+  }
+ },
+ "summary": {
+  "mean": 0.8769291498352735,
+  "std": 0.09071084475874765,
+  "min": 0.6391836734693878,
+  "worst": "Edwardsiella"
+ }
+}

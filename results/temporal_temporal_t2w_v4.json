@@ -1,0 +1,265 @@
+{
+ "tag": "temporal_t2w_v4",
+ "tsv": "/path/to/plasmid_gfm_pilot/audit/temporal/t2w.tsv",
+ "emb": "results/temporal_t2w_v4.npz",
+ "layer": "L12",
+ "min_train": 300,
+ "n_genera": 62,
+ "per_genus": {
+  "Escherichia": {
+   "n_test": 6286,
+   "auc": 0.925716375111113
+  },
+  "Klebsiella": {
+   "n_test": 3646,
+   "auc": 0.9246421284200269
+  },
+  "Borreliella": {
+   "n_test": 1272,
+   "auc": 0.8132317748506783
+  },
+  "Staphylococcus": {
+   "n_test": 1104,
+   "auc": 0.8115942028985508
+  },
+  "Citrobacter": {
+   "n_test": 1046,
+   "auc": 0.9484625030618327
+  },
+  "Enterobacter": {
+   "n_test": 974,
+   "auc": 0.9496814507798237
+  },
+  "Salmonella": {
+   "n_test": 746,
+   "auc": 0.9167247662241518
+  },
+  "Acinetobacter": {
+   "n_test": 646,
+   "auc": 0.8945451408524955
+  },
+  "Enterococcus": {
+   "n_test": 588,
+   "auc": 0.852746540793188
+  },
+  "Listeria": {
+   "n_test": 518,
+   "auc": 0.8626734842951059
+  },
+  "Lactiplantibacillus": {
+   "n_test": 512,
+   "auc": 0.8957366943359375
+  },
+  "Clostridium": {
+   "n_test": 448,
+   "auc": 0.7487842793367347
+  },
+  "Levilactobacillus": {
+   "n_test": 398,
+   "auc": 0.9021994394080958
+  },
+  "Pediococcus": {
+   "n_test": 382,
+   "auc": 0.8379430388421371
+  },
+  "Bacillus": {
+   "n_test": 364,
+   "auc": 0.7810047095761381
+  },
+  "Lactococcus": {
+   "n_test": 272,
+   "auc": 0.8816500865051903
+  },
+  "Pseudomonas": {
+   "n_test": 270,
+   "auc": 0.8164060356652949
+  },
+  "Legionella": {
+   "n_test": 258,
+   "auc": 0.7880536025479238
+  },
+  "Vibrio": {
+   "n_test": 242,
+   "auc": 0.9698791066184004
+  },
+  "Sulfitobacter": {
+   "n_test": 238,
+   "auc": 0.8324270884824518
+  },
+  "Clostridioides": {
+   "n_test": 224,
+   "auc": 0.7330994897959183
+  },
+  "Xanthomonas": {
+   "n_test": 220,
+   "auc": 0.9360330578512397
+  },
+  "Priestia": {
+   "n_test": 218,
+   "auc": 0.6693039306455686
+  },
+  "Pantoea": {
+   "n_test": 214,
+   "auc": 0.8381518036509739
+  },
+  "Bifidobacterium": {
+   "n_test": 210,
+   "auc": 0.8785487528344672
+  },
+  "Lacticaseibacillus": {
+   "n_test": 174,
+   "auc": 0.8579733121944775
+  },
+  "Limosilactobacillus": {
+   "n_test": 152,
+   "auc": 0.8348337950138504
+  },
+  "Bacteroides": {
+   "n_test": 148,
+   "auc": 0.8409422936449964
+  },
+  "Methylosinus": {
+   "n_test": 148,
+   "auc": 0.7848794740686633
+  },
+  "Agrobacterium": {
+   "n_test": 124,
+   "auc": 0.7877211238293443
+  },
+  "Leuconostoc": {
+   "n_test": 116,
+   "auc": 0.8305588585017836
+  },
+  "Segatella": {
+   "n_test": 106,
+   "auc": 0.6418654325382699
+  },
+  "Phaeobacter": {
+   "n_test": 96,
+   "auc": 0.8151041666666666
+  },
+  "Latilactobacillus": {
+   "n_test": 86,
+   "auc": 0.9718766901027582
+  },
+  "Providencia": {
+   "n_test": 86,
+   "auc": 0.8647917793401838
+  },
+  "Burkholderia": {
+   "n_test": 82,
+   "auc": 0.869125520523498
+  },
+  "Streptococcus": {
+   "n_test": 78,
+   "auc": 0.8645627876397107
+  },
+  "Phocaeicola": {
+   "n_test": 76,
+   "auc": 0.7714681440443213
+  },
+  "Synechocystis": {
+   "n_test": 74,
+   "auc": 0.831263696128561
+  },
+  "Campylobacter": {
+   "n_test": 72,
+   "auc": 0.9151234567901234
+  },
+  "Sphingobium": {
+   "n_test": 70,
+   "auc": 0.6889795918367346
+  },
+  "Parageobacillus": {
+   "n_test": 66,
+   "auc": 0.8181818181818182
+  },
+  "Ligilactobacillus": {
+   "n_test": 60,
+   "auc": 0.8166666666666667
+  },
+  "Yersinia": {
+   "n_test": 60,
+   "auc": 0.7255555555555556
+  },
+  "Photobacterium": {
+   "n_test": 60,
+   "auc": 0.8155555555555556
+  },
+  "Methylocystis": {
+   "n_test": 60,
+   "auc": 0.72
+  },
+  "Serratia": {
+   "n_test": 58,
+   "auc": 0.9643281807372176
+  },
+  "Pseudolactococcus": {
+   "n_test": 58,
+   "auc": 0.7942925089179548
+  },
+  "Mycolicibacterium": {
+   "n_test": 56,
+   "auc": 0.6977040816326531
+  },
+  "Ensifer": {
+   "n_test": 56,
+   "auc": 0.8545918367346939
+  },
+  "Bradyrhizobium": {
+   "n_test": 54,
+   "auc": 0.8203017832647462
+  },
+  "Arthrobacter": {
+   "n_test": 52,
+   "auc": 0.8091715976331361
+  },
+  "Aliarcobacter": {
+   "n_test": 52,
+   "auc": 0.8136094674556213
+  },
+  "Weissella": {
+   "n_test": 50,
+   "auc": 0.9984
+  },
+  "Mycobacterium": {
+   "n_test": 48,
+   "auc": 0.6805555555555555
+  },
+  "Acetobacter": {
+   "n_test": 46,
+   "auc": 0.8695652173913044
+  },
+  "Streptomyces": {
+   "n_test": 44,
+   "auc": 0.6033057851239669
+  },
+  "Parabacteroides": {
+   "n_test": 42,
+   "auc": 0.743764172335601
+  },
+  "Fructilactobacillus": {
+   "n_test": 42,
+   "auc": 0.9863945578231292
+  },
+  "Paenarthrobacter": {
+   "n_test": 40,
+   "auc": 0.7625
+  },
+  "Lactobacillus": {
+   "n_test": 40,
+   "auc": 0.845
+  },
+  "Psychrobacter": {
+   "n_test": 40,
+   "auc": 0.7825
+  }
+ },
+ "probe": "StandardScaler + L2 logistic (C=1), torch LBFGS max_iter=100, strong_wolfe; same objective as sklearn lbfgs probe",
+ "summary": {
+  "mean": 0.8306815152711703,
+  "std": 0.08531968694179122,
+  "min": 0.6033057851239669,
+  "worst": "Streptomyces"
+ }
+}

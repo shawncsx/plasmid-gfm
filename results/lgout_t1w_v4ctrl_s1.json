@@ -1,0 +1,121 @@
+{
+ "tag": "t1w_v4ctrl_s1",
+ "layer": "L12",
+ "n_genera": 27,
+ "per_genus": {
+  "Klebsiella": {
+   "n_test": 1074,
+   "auc": 0.8403711910780979
+  },
+  "Levilactobacillus": {
+   "n_test": 792,
+   "auc": 0.9474415875931027
+  },
+  "Enterococcus": {
+   "n_test": 654,
+   "auc": 0.8563065211495478
+  },
+  "Staphylococcus": {
+   "n_test": 572,
+   "auc": 0.9060956525991491
+  },
+  "Escherichia": {
+   "n_test": 228,
+   "auc": 0.8783471837488458
+  },
+  "Lactiplantibacillus": {
+   "n_test": 180,
+   "auc": 0.9254320987654321
+  },
+  "Pediococcus": {
+   "n_test": 154,
+   "auc": 0.8989711587114185
+  },
+  "Acinetobacter": {
+   "n_test": 148,
+   "auc": 0.831263696128561
+  },
+  "Lactococcus": {
+   "n_test": 144,
+   "auc": 0.9349922839506173
+  },
+  "Lacticaseibacillus": {
+   "n_test": 114,
+   "auc": 0.8913511849799939
+  },
+  "Xanthomonas": {
+   "n_test": 106,
+   "auc": 0.8494126023495907
+  },
+  "Citrobacter": {
+   "n_test": 90,
+   "auc": 0.9654320987654321
+  },
+  "Limosilactobacillus": {
+   "n_test": 86,
+   "auc": 0.8983234180638182
+  },
+  "Enterobacter": {
+   "n_test": 80,
+   "auc": 0.8674999999999999
+  },
+  "Clostridium": {
+   "n_test": 80,
+   "auc": 0.9146875
+  },
+  "Salmonella": {
+   "n_test": 78,
+   "auc": 0.8836291913214991
+  },
+  "Pseudomonas": {
+   "n_test": 72,
+   "auc": 0.763888888888889
+  },
+  "Mycobacterium": {
+   "n_test": 72,
+   "auc": 0.8526234567901234
+  },
+  "Weissella": {
+   "n_test": 70,
+   "auc": 0.9600000000000001
+  },
+  "Edwardsiella": {
+   "n_test": 70,
+   "auc": 0.7346938775510203
+  },
+  "Bacteroides": {
+   "n_test": 68,
+   "auc": 0.6799307958477508
+  },
+  "Bacillus": {
+   "n_test": 64,
+   "auc": 0.81640625
+  },
+  "Neisseria": {
+   "n_test": 64,
+   "auc": 0.8232421875
+  },
+  "Mycolicibacterium": {
+   "n_test": 58,
+   "auc": 0.9678953626634959
+  },
+  "Erwinia": {
+   "n_test": 56,
+   "auc": 0.957908163265306
+  },
+  "Aeromonas": {
+   "n_test": 50,
+   "auc": 0.8847999999999999
+  },
+  "Lactobacillus": {
+   "n_test": 44,
+   "auc": 0.8760330578512396
+  }
+ },
+ "summary": {
+  "mean": 0.874332570724553,
+  "std": 0.06865479763368008,
+  "min": 0.6799307958477508,
+  "worst": "Bacteroides"
+ }
+}

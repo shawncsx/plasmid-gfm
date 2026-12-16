@@ -1,0 +1,28 @@
+{
+ "4mer": {
+  "n": 2186,
+  "train": 0.821,
+  "Klebsiella": 0.598,
+  "Staphylococcus": 0.559,
+  "Enterococcus": 0.479,
+  "Levilactobacillus": 0.666,
+  "Acinetobacter": 0.459,
+  "Escherichia": 0.551,
+  "Borreliella": 0.473,
+  "mean": 0.541,
+  "min": 0.459
+ },
+ "gc": {
+  "n": 2186,
+  "train": 0.506,
+  "Klebsiella": 0.51,
+  "Staphylococcus": 0.444,
+  "Enterococcus": 0.636,
+  "Levilactobacillus": 0.711,
+  "Acinetobacter": 0.643,
+  "Escherichia": 0.592,
+  "Borreliella": 0.282,
+  "mean": 0.545,
+  "min": 0.282
+ }
+}
